@@ -1,5 +1,3 @@
-## Configuration
-
 ExceptionReporter can be configured in code or in .NET XML config.
 
 To configure via code, simply set the relevant properties on the _Config_ object of the _ExceptionReporter_ class - see [Sample Usage](Sample-Usage) for complete examples.
