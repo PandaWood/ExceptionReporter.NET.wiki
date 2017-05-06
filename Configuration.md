@@ -8,7 +8,7 @@ For XML, add a special section to your application configuration (app.config) fi
 
 _The XML configuration is currently (accidentally) neglected when new features are added such that setting via code may be necessary - we may look at deprecating XML config in the future to avoid any confusion_
 
-{{
+```
 <configSections>
    <sectionGroup name="ExceptionReporter">
      <section name="Contact" type="System.Configuration.NameValueSectionHandler"/>
@@ -47,4 +47,4 @@ _The XML configuration is currently (accidentally) neglected when new features a
      <add key="ContactBottom" value="Some bottom message"/>
    </LabelMessages>
  </ExceptionReporter>
-}}
+```
