@@ -1,6 +1,4 @@
-## Creating and Sending an Exception Report
 ![](ScreenshotCreateReportButtons.png)
-
 
 ### Copy
 
