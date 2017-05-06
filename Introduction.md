@@ -8,6 +8,6 @@ There are also features to help a developer get all information required and to 
 
 ### Background/History
 
-The Exception Reporter Project is hosted at [http://www.codeplex.com/ExceptionReporter](http___www.codeplex.com_ExceptionReporter) after being hosted at SourceForge by the original author, Phillip Pettit, who first wrote it as commercial software in 2004 under the company name _StrataLogic_. It was then known as _SLSExceptionReporter_.
+The Exception Reporter Project is hosted here at GitHub after being hosted at CodePlex and before that hosted at SourceForge by the original author, Phillip Pettit, who first wrote it as commercial software in 2004 under the company name _StrataLogic_. It was then known as _SLSExceptionReporter_.
 
 ![](Documentation_ScreenshotMainTab.png)
