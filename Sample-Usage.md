@@ -1,5 +1,3 @@
-## Sample Usage
-
 To include the Exception Reporter within your application:
 
 - Add a Reference to **ExceptionReporter.dll** to you project (or use Nuget)
