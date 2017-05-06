@@ -7,7 +7,6 @@ To include the Exception Reporter within your application:
 #### Example 1 - Explicit exception
 
 ```
-{{  
  using ExceptionReporting;
  //...
  
@@ -33,13 +32,11 @@ To include the Exception Reporter within your application:
      //.. various other config available
      reporter.Show(exception);
   }
-}}
 ```
 
 #### Example 2 - WinForms unhandled exception
 
 ```
-{{
  using ExceptionReporting;
  //...
  
@@ -53,5 +50,4 @@ To include the Exception Reporter within your application:
          reporter.Show(e.Exception);
      }
  }
-}}
 ```
