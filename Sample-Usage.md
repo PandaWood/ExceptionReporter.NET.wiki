@@ -1,6 +1,7 @@
-To include the Exception Reporter within your application:
+To include the Exception Reporter within your application either add a Reference to **ExceptionReporter.dll** to your project or use Nuget:
 
-- Add a Reference to **ExceptionReporter.dll** to you project (or use Nuget)
+## Install-Package ExceptionReporter
+
 - add a namespace reference to _ExceptionReporting_ (ie "using ExceptionReporting")
 - Add code to show the Exception Reporter (see Examples below)
 
