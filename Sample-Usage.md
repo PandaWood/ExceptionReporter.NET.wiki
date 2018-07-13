@@ -1,4 +1,5 @@
-To include the Exception Reporter within your application either add a Reference to **ExceptionReporter.NET.dll** to your project (and manually include the dependencies of DotNetZip and SimpleMapi) or use Nuget:
+To include the Exception Reporter within your application either add a Reference to **ExceptionReporter.NET.dll** to your project (and manually include the dependencies of DotNetZip and SimpleMapi) or use Nuget - see https://www.nuget.org/packages/ExceptionReporter/
+
 
 ## Install-Package ExceptionReporter
 
