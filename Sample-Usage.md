@@ -28,6 +28,14 @@ To include the Exception Reporter within your application either add a Reference
      reporter.Config.ShowFlatButtons = true;   // this particular config is code-only
      reporter.Config.TakeScreenshot = true;   // attached if sending email
      reporter.Config.FilesToAttach = new[]() { "c:/file.txt" }; // any other files to attach (if sending via email)
+     reporter.Config.MailMethod = ExceptionReportInfo.EmailMethod.SMTP;  // can also choose EmailMethod.WebService or SimpleMAPI
+     reporter.Config.SmtpServer = "127.0.0.1";
+     reporter.Config.SmtpPort = 2500;
+     reporter.Config.SmtpUsername = "";
+     reporter.Config.SmtpPassword = "";
+     reporter.Config.SmtpFromAddress = "test@test.com";
+     reporter.Config.EmailReportAddress = "support@fuzz.com";
+     reporter.Config.SmtpUseSsl = false;    
      // files to attach are automatically zipped into a single file and attached, if sending via email 
      //.. various other config available
      reporter.Show(exception);
