@@ -18,11 +18,8 @@ To include the Exception Reporter within your application either add a Reference
  catch (Exception exception) 
  {
      ExceptionReporter reporter = new ExceptionReporter();
-
-     // optionally, read properties from app config file (this may deprecate soon)     
-     reporter.ReadConfig();  
  
-     // otherwise, set configuration via code
+     // set configuration via code
      reporter.Config.AppName = "PhotoFuzz";
      reporter.Config.CompanyName = "Fuzz Pty Ltd";
      reporter.Config.TitleText = "PhotoFuzz Error Report";
@@ -30,7 +27,8 @@ To include the Exception Reporter within your application either add a Reference
      reporter.Config.ShowSysInfoTab = false;   // all tabs are shown by default
      reporter.Config.ShowFlatButtons = true;   // this particular config is code-only
      reporter.Config.TakeScreenshot = true;   // attached if sending email
-     reporter.Config.FilesToAttach = new[]() { "c:/file.txt" }; // any other files to attach
+     reporter.Config.FilesToAttach = new[]() { "c:/file.txt" }; // any other files to attach (if sending via email)
+     // files to attach are automatically zipped into a single file and attached, if sending via email 
      //.. various other config available
      reporter.Show(exception);
   }
