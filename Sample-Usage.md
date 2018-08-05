@@ -17,9 +17,8 @@ To include the Exception Reporter within your application either add a Reference
  }
  catch (Exception exception) 
  {
-     ExceptionReporter reporter = new ExceptionReporter();
- 
-     // set configuration via code
+     ExceptionReporter reporter = new ExceptionReporter(); 
+
      reporter.Config.AppName = "PhotoFuzz";
      reporter.Config.CompanyName = "Fuzz Pty Ltd";
      reporter.Config.TitleText = "PhotoFuzz Error Report";
@@ -36,9 +35,11 @@ To include the Exception Reporter within your application either add a Reference
      reporter.Config.SmtpFromAddress = "test@test.com";
      reporter.Config.EmailReportAddress = "support@fuzz.com";
      reporter.Config.SmtpUseSsl = false;    
+
      // files to attach are automatically zipped into a single file and attached, if sending via email 
      //.. various other config available
-     reporter.Show(exception);
+
+     reporter.Show(exception);  // reporter.Send(exception) will send report silently if Method is SMTP or WebService
   }
 ```
 
