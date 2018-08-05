@@ -10,11 +10,12 @@ Save information from all visible tabs as a Formatted Exception Report to file. 
 
 ### Email
 
-Sends a Formatted Exception Report (see below) to an email address using one of 2 methods - determined by configuration
+Sends a Formatted Exception Report (see below) to Email address or WebService:
 
 - SMTP: an e-mail is sent directly to the e-mail address configured Note: the application's configuration must be set with a valid SMTP Server, to and from e-mail addresses, and, where necessary, SMTP authentication username and password.
 - Simple MAPI: the user's email client will be launched and automatically populated with a Formatted Exception Report. The _subject_ and _recipient_ (derived from configuration) are used to populate the relevant fields. By using MAPI, the user is able to modify the message and addresses as they normally would when using their email client. Note: For _Simple MAPI_ to work, the user must have a suitable mail client installed (eg Outlook, Windows Mail).
-
+- WebService: A JSON packet is sent via HTTP "POST" to a RESTful URL - configuration property is *WebServiceUrl*
+A .NET Core project demonstrating the requirements is in the main solution - [WebService.ExceptionReporter](https://github.com/PandaWood/ExceptionReporter.NET/tree/master/src/WebService.ExceptionReporter)
 ## Formatted Exception Report
 
 An exception report includes various information that a developer should find useful in diagnosing  a problem - in addition to any custom message the user has provided & the name of the Application which is [configured](Configuration). The tabs that are configured to be shown/hidden determine what categories of information are included. For example, hiding the AssemblyInfo via _Config.ShowAssembliesTab = false_ will cause Assembly information to not be included in the formatted report.
