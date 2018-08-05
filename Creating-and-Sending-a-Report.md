@@ -86,11 +86,9 @@ An example of The Exception Report (ie formatted/line delimited) is shown below:
  	--Version = 6.1.7600
  
  	Machine
- 	-MOSESMACHINE
  	--Manufacturer = Gigabyte Technology Co., Ltd.
  	--Model = P35-DS3L
  	--TotalPhysicalMemory = 3756515328
- 	--UserName = MachineName\GruberMachine
  
  	-----------------------------
 ```
