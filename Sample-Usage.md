@@ -42,19 +42,26 @@ You would probably create and setup the config somewhere else to make the code c
   }
 ```
 
-#### Example 2 - WinForms unhandled exception
+#### Example Usage #2 - Attach WinForms Unhandled Exception Events
 
 ```
- using ExceptionReporting;
+using ExceptionReporting;
  
- Application.ThreadException += new ThreadExceptionHandler().ApplicationThreadException;
- 
- internal class ThreadExceptionHandler
- {   
-     public void ApplicationThreadException(object sender, ThreadExceptionEventArgs e)
-     {
-         ExceptionReporter reporter = new ExceptionReporter();
-         reporter.Show(e.Exception);
-     }
- }
+Application.ThreadException += new ThreadExceptionHandler().ApplicationThreadException;
+AppDomain.CurrentDomain.UnhandledException += new ThreadExceptionHandler().DomainUnhandledException;
+
+class ExceptionHandler
+{   
+  public void ApplicationThreadException(object sender, ThreadExceptionEventArgs e)
+  {
+    ExceptionReporter reporter = new ExceptionReporter();
+    reporter.Show(e.Exception);
+  }
+
+  public void DomainUnhandledException(object sender, UnhandledExceptionEventArgs e)
+  {
+    ExceptionReporter reporter = new ExceptionReporter();
+    reporter.Show((Exception)e.ExceptionObject);
+  }
+}
 ```
