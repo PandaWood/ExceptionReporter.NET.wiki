@@ -46,10 +46,9 @@ You would probably create and setup the config somewhere else to make the code c
 
 ```
  using ExceptionReporting;
- //...
  
  Application.ThreadException += new ThreadExceptionHandler().ApplicationThreadException;
- //...
+ 
  internal class ThreadExceptionHandler
  {   
      public void ApplicationThreadException(object sender, ThreadExceptionEventArgs e)
