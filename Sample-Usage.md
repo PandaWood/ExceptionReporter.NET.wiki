@@ -23,8 +23,6 @@ To include the Exception Reporter within your application either add a Reference
      reporter.Config.CompanyName = "Fuzz Pty Ltd";
      reporter.Config.TitleText = "PhotoFuzz Error Report";
      reporter.Config.EmailReportAddress = "support@fuzz.com";
-     reporter.Config.ShowSysInfoTab = false;   // all tabs are shown by default
-     reporter.Config.ShowFlatButtons = true;   
      reporter.Config.TakeScreenshot = true;   // attached if sending email
      reporter.Config.FilesToAttach = new[]() { "c:/file.txt" }; // any other files to attach (if sending via email)
      reporter.Config.SendMethod = ReportSendMethod.SMTP;  // can also choose WebService or SimpleMAPI (email client)
@@ -34,8 +32,7 @@ To include the Exception Reporter within your application either add a Reference
      reporter.Config.SmtpPassword = "";
      reporter.Config.SmtpFromAddress = "test@test.com";
      reporter.Config.EmailReportAddress = "support@fuzz.com";
-     reporter.Config.SmtpUseSsl = false;    
-
+   
      // files to attach are automatically zipped into a single file and attached, if sending via email 
      //.. various other config available
 
