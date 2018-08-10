@@ -12,14 +12,13 @@ You would probably create and setup the config somewhere else to make the code c
 
 ```
  using ExceptionReporting;
- //...
  
  try {
-    //... some code
+    //... some code that can throw
  }
  catch (Exception exception) 
  {
-     ExceptionReporter reporter = new ExceptionReporter(); 
+     var reporter = new ExceptionReporter(); 
 
      reporter.Config.AppName = "PhotoFuzz";
      reporter.Config.CompanyName = "Fuzz Pty Ltd";
