@@ -10,7 +10,7 @@ In this case, simply catch the Exception and invoke ExceptionReporter.NET.
 
 You would probably create and setup the config somewhere else to make the code cleaner, but here's an example using SMTP:
 
-```
+```csharp
  using ExceptionReporting;
  
  try {
@@ -44,7 +44,7 @@ You would probably create and setup the config somewhere else to make the code c
 
 #### Example Usage #2 - Attach WinForms Unhandled Exception Events
 
-```
+```csharp
 using ExceptionReporting;
  
 Application.ThreadException += new ExceptionHandler().ApplicationThreadException;
