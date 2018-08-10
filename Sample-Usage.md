@@ -61,7 +61,7 @@ class ExceptionHandler
   public void DomainUnhandledException(object sender, UnhandledExceptionEventArgs e)
   {
     ExceptionReporter reporter = new ExceptionReporter();
-    reporter.Show((Exception)e.ExceptionObject);
+    reporter.Send((Exception)e.ExceptionObject);  // send these silently (ie without showing dialog)
   }
 }
 ```
