@@ -39,7 +39,7 @@ You would probably create and setup the config somewhere else to make the code c
      // attached, if sending via email 
      
      reporter.Show(exception);    // can also pass multiple exceptions here  
-     // reporter.Send(exception)  // this sends report silently if SendMethod is SMTP or WebService
+     // reporter.Send(exception)  // sends without showing a dialog (SMTP/WebService)
   }
 ```
 
