@@ -1,12 +1,13 @@
 To include the Exception Reporter within your application either add a Reference to **ExceptionReporter.NET.dll** to your project (and manually include the dependencies of DotNetZip and SimpleMapi) or use Nuget - see https://www.nuget.org/packages/ExceptionReporter/
 
 
-## Install-Package ExceptionReporter
+##### `Install-Package ExceptionReporter`
 
-- add a namespace reference to _ExceptionReporting_ (ie "using ExceptionReporting")
-- Add code to show the Exception Reporter (see Examples below)
+#### Example Usage #1 - Direct Show
 
-#### Example 1 - Explicit exception
+You might have a high-level point in the code where most exceptions will be thrown.
+In this case, simply catch the Exception and invoke ExceptionReporter.NET
+You would probably create and setup the config somewhere else to make the code cleaner, but here's an example using SMTP:
 
 ```
  using ExceptionReporting;
