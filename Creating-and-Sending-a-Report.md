@@ -1,3 +1,4 @@
+From the user's point of view, when the option to Show a dialog is set, there are 3 ways to get a report to the developer:
 ![](ScreenshotCreateReportButtons.png)
 
 ### Copy
