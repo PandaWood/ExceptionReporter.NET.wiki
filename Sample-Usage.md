@@ -25,12 +25,12 @@ You would probably create and setup the config somewhere else to make the code c
      reporter.Config.TitleText = "PhotoFuzz Error Report";
      reporter.Config.EmailReportAddress = "support@fuzz.com";
      reporter.Config.TakeScreenshot = true;   // attached if sending email
-     reporter.Config.FilesToAttach = new[] { "c:/app/config.ini", "c:app/error.log" }; 
+     reporter.Config.FilesToAttach = new[] { "c:/app/config.ini", "c:/app/error.log" }; 
      reporter.Config.SendMethod = ReportSendMethod.SMTP;  // also WebService/SimpleMAPI
      reporter.Config.SmtpServer = "127.0.0.1";
      reporter.Config.SmtpPort = 2500;
-     reporter.Config.SmtpUsername = "";
-     reporter.Config.SmtpPassword = "";
+     reporter.Config.SmtpUsername = "jon";
+     reporter.Config.SmtpPassword = "1234";
      reporter.Config.SmtpFromAddress = "test@test.com";
      reporter.Config.EmailReportAddress = "support@fuzz.com";
    
