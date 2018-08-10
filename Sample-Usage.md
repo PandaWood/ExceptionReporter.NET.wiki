@@ -33,10 +33,11 @@ To include the Exception Reporter within your application either add a Reference
      reporter.Config.SmtpFromAddress = "test@test.com";
      reporter.Config.EmailReportAddress = "support@fuzz.com";
    
-     // files to attach are automatically zipped into a single file and attached, if sending via email 
-     //.. various other config available
-
-     reporter.Show(exception);  // reporter.Send(exception) will send report silently if Method is SMTP or WebService
+     // files to attach are automatically zipped into a single file and 
+     // attached, if sending via email 
+     
+     reporter.Show(exception);  
+     // reporter.Send(exception) will send report silently if SendMethod is SMTP or WebService
   }
 ```
 
