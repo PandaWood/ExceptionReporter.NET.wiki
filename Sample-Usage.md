@@ -25,8 +25,8 @@ You would probably create and setup the config somewhere else to make the code c
      reporter.Config.TitleText = "PhotoFuzz Error Report";
      reporter.Config.EmailReportAddress = "support@fuzz.com";
      reporter.Config.TakeScreenshot = true;   // attached if sending email
-     reporter.Config.FilesToAttach = new[]() { "c:/my-app/config.ini", "errors.log" }; 
-     reporter.Config.SendMethod = ReportSendMethod.SMTP;  // see also WebService/SimpleMAPI
+     reporter.Config.FilesToAttach = new[] { "c:/app/config.ini", "c:app/error.log" }; 
+     reporter.Config.SendMethod = ReportSendMethod.SMTP;  // also WebService/SimpleMAPI
      reporter.Config.SmtpServer = "127.0.0.1";
      reporter.Config.SmtpPort = 2500;
      reporter.Config.SmtpUsername = "";
@@ -35,10 +35,10 @@ You would probably create and setup the config somewhere else to make the code c
      reporter.Config.EmailReportAddress = "support@fuzz.com";
    
      // files to attach are automatically zipped into a single file and 
-     // attached, if sending via email 
+     // attached, if sending via email (SMTP/SimpleMAPI)
      
      reporter.Show(exception);    // can also pass multiple exceptions here  
-     // reporter.Send(exception)  // sends without showing a dialog (SMTP/WebService)
+     // reporter.Send(exception)  // sends without showing dialog (SMTP/WebService)
   }
 ```
 
