@@ -47,8 +47,8 @@ You would probably create and setup the config somewhere else to make the code c
 ```
 using ExceptionReporting;
  
-Application.ThreadException += new ThreadExceptionHandler().ApplicationThreadException;
-AppDomain.CurrentDomain.UnhandledException += new ThreadExceptionHandler().DomainUnhandledException;
+Application.ThreadException += new ExceptionHandler().ApplicationThreadException;
+AppDomain.CurrentDomain.UnhandledException += new ExceptionHandler().DomainUnhandledException;
 
 class ExceptionHandler
 {   
