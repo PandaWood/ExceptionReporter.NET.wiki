@@ -22,7 +22,7 @@ Sends a Formatted Exception Report (see below) to an Email address or WebService
 A .NET Core project demonstrating the requirements is in the main solution - [WebService.ExceptionReporter](https://github.com/PandaWood/ExceptionReporter.NET/tree/master/src/WebService.ExceptionReporter)
 ## Formatted Exception Report
 
-An exception report includes various information that a developer should find useful in diagnosing  a problem - in addition to any custom message the user has provided & the name of the Application which is [configured](Configuration). The tabs that are configured to be shown/hidden determine what categories of information are included. For example, hiding the AssemblyInfo via _Config.ShowAssembliesTab = false_ will cause Assembly information to not be included in the formatted report.
+An exception report includes various information that a developer should find useful in diagnosing  a problem - in addition to any custom message the user has provided & the name of the Application. The tabs that are configured to be shown/hidden determine what categories of information are included. For example, hiding the AssemblyInfo via _Config.ShowAssembliesTab = false_ will cause Assembly information to not be included in the formatted report.
 
 The type of information within the categories is not configurable (ie within System Information is Memory/OS/Language/CurrentTimeZone etc) but hopefully generically useful, such that even if there is more than required, it can simply be ignored. We specifically try not to include too much.
 
