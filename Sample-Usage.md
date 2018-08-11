@@ -48,7 +48,6 @@ You would probably create and setup the config somewhere else to make the code c
 using ExceptionReporting;
  
 Application.ThreadException += new ExceptionHandler().ApplicationThreadException;
-AppDomain.CurrentDomain.UnhandledException += new ExceptionHandler().DomainUnhandledException;
 
 class ExceptionHandler
 {   
@@ -56,12 +55,6 @@ class ExceptionHandler
   {
     ExceptionReporter reporter = new ExceptionReporter();
     reporter.Show(e.Exception);
-  }
-
-  public void DomainUnhandledException(object sender, UnhandledExceptionEventArgs e)
-  {
-    ExceptionReporter reporter = new ExceptionReporter();
-    reporter.Send((Exception)e.ExceptionObject);  // send these silently (ie without showing dialog)
-  }
+  } 
 }
 ```
