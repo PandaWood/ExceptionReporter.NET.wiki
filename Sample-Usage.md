@@ -66,7 +66,7 @@ private static void Application_ThreadException(object sender, ThreadExceptionEv
 
 #### WPF
 
-Attach an event handler to the `DispatcherUnhandledException` event of your application.
+Attach an event handler to the `DispatcherUnhandledException` event
 
 ```csharp
 public App()
