@@ -3,7 +3,7 @@ To include the Exception Reporter within your application either add a Reference
 
 ##### `Install-Package ExceptionReporter`
 
-#### Example Usage #1 - Direct Show
+#### Directly Invoke
 
 You might have a high-level point in the code where most exceptions will be thrown.
 In this case, simply catch the Exception and invoke ExceptionReporter.NET.
@@ -42,7 +42,7 @@ You would probably create and setup the config somewhere else to make the code c
   }
 ```
 
-#### Example Usage #2 - Attach WinForms Unhandled Exception Events
+#### WinForms
 
 ```csharp
 using ExceptionReporting;
@@ -56,6 +56,20 @@ static void Main()
 }
 
 private static void Application_ThreadException(object sender, ThreadExceptionEventArgs e)
+{
+  ExceptionReporter er = new ExceptionReporter();
+  er.Show(e.Exception);
+}
+```
+
+#### WPF
+```csharp
+public App()
+{
+  DispatcherUnhandledException += OnDispatcherUnhandledException;
+}
+
+void OnDispatcherUnhandledException(object sender, DispatcherUnhandledExceptionEventArgs e)
 {
   ExceptionReporter er = new ExceptionReporter();
   er.Show(e.Exception);
