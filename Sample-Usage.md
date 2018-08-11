@@ -8,7 +8,7 @@ To include the Exception Reporter within your application either add a Reference
 You might have a high-level point in the code where most exceptions will be thrown.
 In this case, simply catch the Exception and invoke ExceptionReporter.NET.
 
-You would probably create and setup the config somewhere else to make the code cleaner, but here's an example using SMTP:
+You would probably create and setup the config somewhere else to make the code cleaner, but here's an example:
 
 ```csharp
  using ExceptionReporting;
@@ -65,6 +65,9 @@ private static void Application_ThreadException(object sender, ThreadExceptionEv
 ```
 
 #### WPF
+
+Attach an event handler to the `DispatcherUnhandledException` event of your application.
+
 ```csharp
 public App()
 {
