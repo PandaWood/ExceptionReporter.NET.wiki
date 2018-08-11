@@ -47,14 +47,17 @@ You would probably create and setup the config somewhere else to make the code c
 ```csharp
 using ExceptionReporting;
  
-Application.ThreadException += new ExceptionHandler().ApplicationThreadException;
+[STAThread]
+static void Main()
+{ 
+  Application.ThreadException += new ThreadExceptionEventHandler(Application_ThreadException);
+  //...
+  Application.Run(new Form1());
+}
 
-class ExceptionHandler
-{   
-  public void ApplicationThreadException(object sender, ThreadExceptionEventArgs e)
-  {
-    ExceptionReporter reporter = new ExceptionReporter();
-    reporter.Show(e.Exception);
-  } 
+private static void Application_ThreadException(object sender, ThreadExceptionEventArgs e)
+{
+  ExceptionReporter er = new ExceptionReporter();
+  er.Show(e.Exception);
 }
 ```
