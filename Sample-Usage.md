@@ -44,6 +44,8 @@ You would probably create and setup the config somewhere else to make the code c
 
 #### WinForms
 
+Attach an event handler to the `Application.ThreadException` event before calling `Application.Run()`
+
 ```csharp
 using ExceptionReporting;
  
