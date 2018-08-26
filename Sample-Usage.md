@@ -18,27 +18,27 @@ You would probably create and setup the config somewhere else to make the code c
  }
  catch (Exception exception) 
  {
-     var reporter = new ExceptionReporter(); 
+     var er = new ExceptionReporter(); 
 
-     reporter.Config.AppName = "PhotoFuzz";
-     reporter.Config.CompanyName = "Fuzz Pty Ltd";
-     reporter.Config.TitleText = "PhotoFuzz Error Report";
-     reporter.Config.EmailReportAddress = "support@fuzz.com";
-     reporter.Config.TakeScreenshot = true;   // attached if sending email
-     reporter.Config.FilesToAttach = new[] { "c:/app/config.ini", "c:/app/error.log" }; 
-     reporter.Config.SendMethod = ReportSendMethod.SMTP;  // also WebService/SimpleMAPI
-     reporter.Config.SmtpServer = "127.0.0.1";
-     reporter.Config.SmtpPort = 2500;
-     reporter.Config.SmtpUsername = "jon";
-     reporter.Config.SmtpPassword = "1234";
-     reporter.Config.SmtpFromAddress = "test@test.com";
-     reporter.Config.EmailReportAddress = "support@fuzz.com";
+     er.Config.AppName = "PhotoFuzz";
+     er.Config.CompanyName = "Fuzz Pty Ltd";
+     er.Config.TitleText = "PhotoFuzz Error Report";
+     er.Config.EmailReportAddress = "support@fuzz.com";
+     er.Config.TakeScreenshot = true;   // attached if sending email
+     er.Config.FilesToAttach = new[] { "c:/app/config.ini", "c:/app/error.log" }; 
+     er.Config.SendMethod = ReportSendMethod.SMTP;  // also WebService/SimpleMAPI
+     er.Config.SmtpServer = "127.0.0.1";
+     er.Config.SmtpPort = 2500;
+     er.Config.SmtpUsername = "jon";
+     er.Config.SmtpPassword = "1234";
+     er.Config.SmtpFromAddress = "test@test.com";
+     er.Config.EmailReportAddress = "support@fuzz.com";
    
      // files to attach are automatically zipped into a single file and 
      // attached, if sending via email (SMTP/SimpleMAPI)
      
-     reporter.Show(exception);    // can also pass multiple exceptions here  
-     // reporter.Send(exception)  // sends without showing dialog (SMTP/WebService)
+     er.Show(exception);    // can also pass multiple exceptions here  
+     // er.Send(exception)  // sends without showing dialog (SMTP/WebService)
   }
 ```
 
