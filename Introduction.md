@@ -1,4 +1,4 @@
-**Exception Reporter** can send a report silently or presents the user with a dialog. The technical details of an exception and gathers details about the system that might help pin-point the issue. Most importantly, it allows the user to send an _Exception Report_ with all relevant details to the developer.
+**Exception Reporter** can send a report silently or present the user with a dialog with various options. The technical details of an exception are gathered as well as details about the system (memory/versions/region etc). Most importantly, it allows the user to send an _Exception Report_ with all relevant details to the developer.
 
 For a quick idea on how to start using it, see [Sample Usage](Sample-Usage).
 
