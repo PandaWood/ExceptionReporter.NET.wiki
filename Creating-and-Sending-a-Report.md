@@ -4,15 +4,15 @@ From the user's point of view, when the option to Show a dialog is set, there ar
 
 ### Copy
 
-Copy information from all visible tabs to the clipboard as a Formatted Exception Report] (see below). The user can then paste & use the textual information/report at their own convenience.
+Copy a formatted plain-text report (see below) to the clipboard
 
 ### Save
 
-Save information from all visible tabs as a Formatted Exception Report to file. The user will be prompted to select the location and name of the text file to save.
+Save a formatted plain-text report to file. The user will be prompted to select the location and name of the text file to save
 
 ### Send
 
-Sends a Formatted Exception Report (see below) to an Email address or WebService:
+Sends a formatted report to an Email address or WebService:
 
 - SMTP: an e-mail is sent directly to the e-mail address configured Note: the application's configuration must be set with a valid SMTP Server, to and from e-mail addresses, and, where necessary, SMTP authentication username and password.
 
