@@ -10,7 +10,8 @@ Copy a report to the clipboard
 
 Save a report to file. The user will be prompted to select the location and name of the text file to save
 
-### Send
+### Send/Email
+(The button will say "Send" if `SendReportMethod` is `WebService`)
 
 Sends a report to an Email address or WebService:
 
