@@ -23,8 +23,8 @@ Send via 3 methods (see configuration class `ExceptionReportInfo` property `Send
 
 - SMTP: an e-mail is sent to the e-mail address configured (`EmailReportAddress`). For SMTP settings see `ExceptionReportInfo` class properties `SmtpServer`, `SmtpFromAddress`, and where necessary, `SmtpUsername` and `SmtpFromAddress`. Also `SmtpUseSsl`, `SmtpMailPriority`, `SmtpPort` and `SmtpUseDefaultCredentials` etc can also be set.
 
-- Simple MAPI: the user's email client will be launched and automatically populated with an exception report. The _subject_ and _recipient_ (derived from configuration) are used to populate the relevant fields. 
-By using MAPI, the user has the advantage of being able to modify the message as they normally would when using their email client. Note: For _Simple MAPI_ to work, the user must have a suitable mail client installed (eg Outlook, Windows Mail). This is somewhat of a risk, however, I have found most professional/corporate users have no issues with this, so might be a reasonable option for some products
+- Simple MAPI: the user's email client will be launched and a new message automatically created and populated with an exception report. The _subject_ and _recipient_ (derived from configuration) populate the relevant fields. 
+By using MAPI, the user can modify the message as they normally would when using their email client. Note: For _Simple MAPI_ to work, the user must have a suitable mail client installed (eg Outlook, Windows Mail). This is somewhat of a risk, however, I have found most professional/corporate users have no issues with this, so might be a reasonable option for some products
 
 - WebService: A JSON packet is sent via HTTP **POST** to a RESTful URL - configuration property is *WebServiceUrl*
 A .NET Core project demonstrating the requirements is in the main solution - [WebService.ExceptionReporter](https://github.com/PandaWood/ExceptionReporter.NET/tree/master/src/Demos/WebService)
