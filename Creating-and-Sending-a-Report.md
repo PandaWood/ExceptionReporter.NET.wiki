@@ -19,5 +19,5 @@ Sends a report to an Email address or WebService:
 - Simple MAPI: the user's email client will be launched and automatically populated with a Formatted Exception Report. The _subject_ and _recipient_ (derived from configuration) are used to populate the relevant fields. By using MAPI, the user is able to modify the message and addresses as they normally would when using their email client. Note: For _Simple MAPI_ to work, the user must have a suitable mail client installed (eg Outlook, Windows Mail).
 
 - WebService: A JSON packet is sent via HTTP "POST" to a RESTful URL - configuration property is *WebServiceUrl*
-A .NET Core project demonstrating the requirements is in the main solution - [WebService.ExceptionReporter](https://github.com/PandaWood/ExceptionReporter.NET/tree/master/src/WebService.ExceptionReporter)
+A .NET Core project demonstrating the requirements is in the main solution - [WebService.ExceptionReporter](https://github.com/PandaWood/ExceptionReporter.NET/tree/master/src/Demos/WebService)
 
