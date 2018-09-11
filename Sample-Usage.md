@@ -1,4 +1,4 @@
-To include ExceptionReporter.NET within your application either add a Reference to **ExceptionReporter.NET.dll** to your project (and manually include the dependencies of [DotNetZip](https://github.com/haf/DotNetZip.Semverd), [SimpleMapi](https://github.com/PandaWood/Simple-MAPI.NET/releases/tag/1.1.0) and [Handlebars.NET](https://github.com/rexm/Handlebars.Net/releases/tag/v1.9.0)) or use Nuget - see https://www.nuget.org/packages/ExceptionReporter/
+To include ExceptionReporter.NET within your application either add a Reference to **ExceptionReporter.NET.dll** to your project (and manually include the dependencies of [DotNetZip](https://github.com/haf/DotNetZip.Semverd), [SimpleMapi](https://github.com/PandaWood/Simple-MAPI.NET/releases/tag/1.1.0) and [Handlebars.NET](https://github.com/rexm/Handlebars.Net/releases/tag/v1.9.0)) or use [Nuget](https://www.nuget.org/packages/ExceptionReporter).
 
 
 ##### `Install-Package ExceptionReporter`
