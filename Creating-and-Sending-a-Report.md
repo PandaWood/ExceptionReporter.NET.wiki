@@ -4,15 +4,15 @@ When the option to Show a dialog is set, there are 3 ways to get a report to the
 
 ### Copy
 
-Copy a formatted plain-text report (see below) to the clipboard
+Copy a report to the clipboard
 
 ### Save
 
-Save a formatted plain-text report to file. The user will be prompted to select the location and name of the text file to save
+Save a report to file. The user will be prompted to select the location and name of the text file to save
 
 ### Send
 
-Sends a formatted report to an Email address or WebService:
+Sends a report to an Email address or WebService:
 
 - SMTP: an e-mail is sent directly to the e-mail address configured Note: the application's configuration must be set with a valid SMTP Server, to and from e-mail addresses, and, where necessary, SMTP authentication username and password.
 
