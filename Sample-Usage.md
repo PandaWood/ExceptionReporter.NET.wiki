@@ -13,27 +13,31 @@ You would probably create and setup the config somewhere else to make the code c
 ```csharp
  using ExceptionReporting;
  
- try {
+ try 
+ {
     //... some code that can throw
  }
  catch (Exception exception) 
  {
-     var er = new ExceptionReporter(); 
-
-     er.Config.AppName = "PhotoFuzz";
-     er.Config.CompanyName = "Fuzz Pty Ltd";
-     er.Config.TitleText = "PhotoFuzz Error Report";
-     er.Config.EmailReportAddress = "support@fuzz.com";
-     er.Config.TakeScreenshot = true;   // attached if sending email
-     er.Config.FilesToAttach = new[] { "c:/app/config.ini", "c:/app/error.log" }; 
-     er.Config.SendMethod = ReportSendMethod.SMTP;  // also WebService/SimpleMAPI
-     er.Config.SmtpServer = "127.0.0.1";
-     er.Config.SmtpPort = 2500;
-     er.Config.SmtpUsername = "jon";
-     er.Config.SmtpPassword = "1234";
-     er.Config.SmtpFromAddress = "test@test.com";
-     er.Config.EmailReportAddress = "support@fuzz.com";
-   
+     var er = new ExceptionReporter 
+     {
+       Config = 
+       {
+         AppName = "PhotoFuzz";
+         CompanyName = "Fuzz Pty Ltd";
+         TitleText = "PhotoFuzz Error Report";
+         EmailReportAddress = "support@fuzz.com";
+         TakeScreenshot = true;   // attached if sending email
+         FilesToAttach = new[] { "c:/app/config.ini", "c:/app/error.log" }; 
+         SendMethod = ReportSendMethod.SMTP;  // also WebService/SimpleMAPI
+         SmtpServer = "127.0.0.1";
+         SmtpPort = 2500;
+         SmtpUsername = "jon";
+         SmtpPassword = "1234";
+         SmtpFromAddress = "test@test.com";         
+       }
+     }
+     
      // files to attach are automatically zipped into a single file and 
      // attached, if sending via email (SMTP/SimpleMAPI)
      
