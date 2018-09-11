@@ -1,10 +1,10 @@
-When the option to Show a dialog is set, there are 3 ways to get a report to the developer:
+When the option to Show a dialog is set, there are 3 ways to get the exception *report*:
 
 ![](ScreenshotCreateReportButtons.png)
 
 ### Copy
 
-Copy a report to the clipboard (then send it manually eg via chat/email)
+Copy to clipboard (then send it manually eg via chat/email)
 
 ### Save (to file)
 
