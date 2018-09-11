@@ -8,7 +8,7 @@ To include ExceptionReporter.NET within your application either add a Reference 
 You might have a high-level point in the code where most exceptions will be thrown.
 In this case, simply catch the Exception and invoke ExceptionReporter.NET.
 
-You would probably create and setup the config somewhere else to make the code cleaner, but here's an example:
+Here's an example:
 
 ```csharp
  using ExceptionReporting;
