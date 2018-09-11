@@ -23,18 +23,18 @@ Here's an example:
      {
        Config = 
        {
-         AppName = "PhotoFuzz";
-         CompanyName = "Fuzz Pty Ltd";
-         TitleText = "PhotoFuzz Error Report";
-         EmailReportAddress = "support@fuzz.com";
-         TakeScreenshot = true;   // attached if sending email
-         FilesToAttach = new[] { "c:/app/config.ini", "c:/app/error.log" }; 
-         SendMethod = ReportSendMethod.SMTP;  // also WebService/SimpleMAPI
-         SmtpServer = "127.0.0.1";
-         SmtpPort = 2500;
-         SmtpUsername = "jon";
-         SmtpPassword = "1234";
-         SmtpFromAddress = "test@test.com";         
+         AppName = "PhotoFuzz",
+         CompanyName = "Fuzz Pty Ltd",
+         TitleText = "PhotoFuzz Error Report",
+         EmailReportAddress = "support@fuzz.com",
+         TakeScreenshot = true,   // attached if sending email
+         FilesToAttach = new[] { "c:/app/config.ini", "c:/app/error.log" },
+         SendMethod = ReportSendMethod.SMTP,  // also WebService/SimpleMAPI
+         SmtpServer = "127.0.0.1",
+         SmtpPort = 2500,
+         SmtpUsername = "jon",
+         SmtpPassword = "1234",
+         SmtpFromAddress = "test@test.com"      
        }
      }
      
