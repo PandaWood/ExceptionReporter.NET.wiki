@@ -19,7 +19,7 @@ Sends a report to an Email address or WebService.
 
 - For both Email types (`SMTP` and `SimpleMAPI`) files are attached to the email in a single compressed ZIP file. If any of the files to be attached are already zip files (ie end in ".zip") they will be added as separate attachments (just to avoid Russian Dolls with zip files)
 
-Send via 3 methods (see configuration class `ExceptionReportInfo` property `SendReportMethod`):
+Send via 3 methods (see config property `SendReportMethod`):
 
 - SMTP: an e-mail is sent to the e-mail address configured (`EmailReportAddress`). For SMTP settings see `ExceptionReportInfo` class properties `SmtpServer`, `SmtpFromAddress`, and where necessary, `SmtpUsername` and `SmtpFromAddress`. Also `SmtpUseSsl`, `SmtpMailPriority`, `SmtpPort` and `SmtpUseDefaultCredentials` etc can also be set.
 
