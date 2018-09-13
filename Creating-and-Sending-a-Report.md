@@ -28,8 +28,7 @@ Also
   * `SmtpPort` and
   * `SmtpUseDefaultCredentials` etc
 
-- Simple MAPI: the user's email client will be launched and a new message automatically created and populated with an exception report. The _subject_ and _recipient_ (derived from configuration) populate the relevant fields
-Note: 
+- Simple MAPI: the user's email client will be launched and a new message automatically created and populated with an exception report. The _subject_, _body_ and _recipient_ are populated from the relevant config properties
   * NB For _Simple MAPI_ to work, the user must have a suitable email client installed (eg Outlook, Windows Mail). This is somewhat of a risk, however, I have found almost all professional/corporate users have no issues with this, so might be a reasonable option for some products
 
 - WebService: A JSON packet is sent via HTTP **POST** to a RESTful URL (`WebServiceUrl`) 
