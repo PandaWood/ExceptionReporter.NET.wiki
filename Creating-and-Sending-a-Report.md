@@ -15,13 +15,14 @@ Sends a report to an Email address or WebService.
 
 - The button will say "Send" if `SendReportMethod` is `WebService` otherwise "Email"
 
-- Attachments will include all configured files (see `ExceptionReportInfo.FilesToAttach`) and if `TakeScreenshot` is true, the screenshot JPEG file
+- Attachments will include all configured files (see `FilesToAttach`) and if `TakeScreenshot` is true, the screenshot JPEG file
 
 - For both Email types (`SMTP` and `SimpleMAPI`) files are attached to the email in a single compressed ZIP file. If any of the files to be attached are already zip files (ie end in ".zip") they will be added as separate attachments (just to avoid Russian Dolls with zip files)
 
 Send via 3 methods (see config property `SendReportMethod`):
 
-- SMTP: an e-mail is sent to the e-mail address configured (`EmailReportAddress`). For SMTP settings see `ExceptionReportInfo` class properties `SmtpServer`, `SmtpFromAddress`, and where necessary, `SmtpUsername` and `SmtpFromAddress`. Also `SmtpUseSsl`, `SmtpMailPriority`, `SmtpPort` and `SmtpUseDefaultCredentials` etc can also be set.
+- SMTP: an e-mail is sent to the e-mail address configured (`EmailReportAddress`). For SMTP settings see `ExceptionReportInfo` class properties `SmtpServer`, `SmtpFromAddress`, and where necessary, `SmtpUsername` and `SmtpFromAddress`. 
+Also `SmtpUseSsl`, `SmtpMailPriority`, `SmtpPort` and `SmtpUseDefaultCredentials` etc can also be set.
 
 - Simple MAPI: the user's email client will be launched and a new message automatically created and populated with an exception report. The _subject_ and _recipient_ (derived from configuration) populate the relevant fields. 
 Note: For _Simple MAPI_ to work, the user must have a suitable mail client installed (eg Outlook, Windows Mail). This is somewhat of a risk, however, I have found most professional/corporate users have no issues with this, so might be a reasonable option for some products
