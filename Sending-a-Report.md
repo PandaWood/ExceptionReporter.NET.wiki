@@ -30,7 +30,7 @@ er.Send(new MySendEvents(), exception);
 ```
 
 ## User Sending
-When the option to Show a dialog is set, there are 3 ways to get the exception *report*:
+When the option to Show a dialog is set, there are 3 ways for the user to send the exception *report*:
 
 ![](ScreenshotCreateReportButtons.png)
 
