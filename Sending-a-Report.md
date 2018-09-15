@@ -7,11 +7,11 @@ class MySendEvents : IReportSendEvent
 {
   public void Completed(bool success) 
   { 
-    log.Debug("Exception Report send completed: " + success); 
+    Console.WriteLine("Exception Report send completed: " + success); 
   }
   public void ShowError(string message, Exception exception) 
   { 
-    log.Debug("Exception Report fail: " + message + Environment.NewLine + exception);
+    Console.WriteLine("Exception Report fail: " + message + Environment.NewLine + exception);
   }
 }
 
