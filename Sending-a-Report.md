@@ -1,3 +1,35 @@
+## Silent Sending
+Silent sending of a report is done asynchronously and the events of success/failure can be subscribed to (on the sending thread) by passing an implementation of `IReportSendEvent`. For example:
+
+```csharp
+...
+class MySendEvents : IReportSendEvent
+{
+  public void Completed(bool success) 
+  { 
+    log.Debug("Exception Report send completed: " + success); 
+  }
+  public void ShowError(string message, Exception exception) 
+  { 
+    log.Debug("Exception Report fail: " + message + Environment.NewLine + exception);
+  }
+}
+
+...
+var er = new ExceptionReporter 
+{
+  Config =
+  {	
+    AppName = "PhotoFuzz",
+    SendMethod = ReportSendMethod.WebService,
+    WebServiceUrl = "http://photofuzz/apiv1"
+  } 
+}
+er.Send(new MySendEvents(), exception);
+
+```
+
+## User Sending
 When the option to Show a dialog is set, there are 3 ways to get the exception *report*:
 
 ![](ScreenshotCreateReportButtons.png)
