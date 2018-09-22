@@ -5,3 +5,7 @@ Reports come in 3 preset flavors:
 3. [Markdown](https://www.markdownguide.org/getting-started)
 
 These can be selected in configuration via the property `ReportTemplateFormat`
+
+## Custom Templates
+Custom templates can also be written using Handlebars/Mustache templating engine
+
