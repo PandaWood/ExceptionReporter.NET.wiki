@@ -12,7 +12,8 @@ var er = new ExceptionReporter() { Config = { ReportTemplateFormat = TemplateFor
 
 ## Custom Templates
 Custom templates can also be written using [Handlebars](http://handlebarsjs.com/) templating engine.
-To write a custom template you will need to know the variables available and these are wholly represented by the class [ReportModel](https://github.com/PandaWood/ExceptionReporter.NET/blob/master/src/ExceptionReporting/Templates/ReportModel.cs)
+To write a custom template you will need to know the variables available. 
+The available variables are contained in the class [ReportModel](https://github.com/PandaWood/ExceptionReporter.NET/blob/master/src/ExceptionReporting/Templates/ReportModel.cs)
 
 The template for plain text (used internally) also serves as an example.
 ```text
