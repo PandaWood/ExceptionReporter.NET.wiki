@@ -20,6 +20,10 @@ var er = new ExceptionReporter()
 You can also write your own output format using templates written in the [Handlebars](http://handlebarsjs.com/) templating engine.
 To write a custom template you will need to know the variables available - see the class [ReportModel](https://github.com/PandaWood/ExceptionReporter.NET/blob/master/src/ExceptionReporting/Templates/ReportModel.cs)
 
+```csharp
+ReportCustomTemplate = "My Report for {{App.Name}}";
+```
+
 Basically, an object of type `[ReportModel]` is created and filled by ExceptionReporter before being passed to your custom template. So this class represents all the variables available to your template.
 
 The template for plain text (used internally) also serves as an example.
