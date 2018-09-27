@@ -7,7 +7,13 @@ Reports can be generated in 3 different formats:
 The format can be chosen via the configuration property `ReportTemplateFormat` eg
 
 ```csharp
-var er = new ExceptionReporter() { Config = { ReportTemplateFormat = TemplateFormat.Text }}
+var er = new ExceptionReporter() 
+{ 
+  Config = 
+  { 
+    ReportTemplateFormat = TemplateFormat.Text 
+  }
+}
 ```
 
 ## Custom Templates
