@@ -1,4 +1,4 @@
-Reports can be generated in 3 different formats:
+Reports can be generated in 3 preset formats:
 
 1. [Plain Text](https://techterms.com/definition/plaintext)
 2. [HTML](https://www.le.ac.uk/oerresources/bdra/html/page_03.htm)
