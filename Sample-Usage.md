@@ -56,7 +56,14 @@ using ExceptionReporting;
 [STAThread]
 static void Main()
 { 
+  // Add the event handler for handling UI thread exceptions to the event.
   Application.ThreadException += new ThreadExceptionEventHandler(Application_ThreadException);
+
+  // Set the unhandled exception mode to force all Windows Forms errors to go through our handler.
+  Application.SetUnhandledExceptionMode(UnhandledExceptionMode.CatchException);
+
+  // Add the event handler for handling non-UI thread exceptions to the event. 
+  AppDomain.CurrentDomain.UnhandledException += new UnhandledExceptionEventHandler(CurrentDomain_UnhandledException);
   //...
   Application.Run(new Form1());
 }
@@ -65,6 +72,19 @@ private static void Application_ThreadException(object sender, ThreadExceptionEv
 {
   ExceptionReporter er = new ExceptionReporter();
   er.Show(e.Exception);
+}
+
+private static void CurrentDomain_UnhandledException(object sender, UnhandledExceptionEventArgs e)
+{
+  // without the thread you won't be able to copy to clipboard or open save file dialog because it must occur on the STA Thread
+  var thread = new Thread(() =>
+  {
+    ExceptionReporter er = new ExceptionReporter();
+    er.Show((Exception)e.ExceptionObject);
+  });
+  thread.SetApartmentState(ApartmentState.STA);
+  thread.Start();
+  thread.Join();
 }
 ```
 
