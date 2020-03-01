@@ -76,7 +76,8 @@ private static void Application_ThreadException(object sender, ThreadExceptionEv
 
 private static void CurrentDomain_UnhandledException(object sender, UnhandledExceptionEventArgs e)
 {
-  // without the thread you won't be able to copy to clipboard or open save file dialog because it must occur on the STA Thread
+  // without thread it won't be possible to copy to clipboard or open save file dialog because 
+  // it must occur on the STA Thread
   var thread = new Thread(() =>
   {
     ExceptionReporter er = new ExceptionReporter();
