@@ -101,6 +101,7 @@ public App()
 
 void OnDispatcherUnhandledException(object sender, DispatcherUnhandledExceptionEventArgs e)
 {
+  e.Handled = true;
   ExceptionReporter er = new ExceptionReporter();
   er.Show(e.Exception);
 }
